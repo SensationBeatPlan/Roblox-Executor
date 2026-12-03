@@ -1,0 +1,8 @@
+{
+  "application": "Roblox Executor",
+  "version": "v2.8.5",
+  "buildId": "8d9efc97",
+  "platform": "Windows x64",
+  "keyless": true,
+  "autoInject": true
+}
